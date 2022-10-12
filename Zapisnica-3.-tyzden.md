@@ -1,6 +1,6 @@
 
 
-Dátum konania : 03.10 Čas konania: 10:40 - 11:20 Pritomni: Sebastian, Lucia, David, Martin Program:
+Dátum konania : 03.10. Čas konania: 10:40 - 11:20 Pritomni: Sebastian, Lucia, David, Martin Program:
 
 * Prediskutovali sme (predovsetkym) nespecifikovane/nejasné poziadavky od zadavatela.
 * dohodli sme sa, ze GUI budeme robiť pomocou pyside + Qt
