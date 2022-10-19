@@ -9,22 +9,22 @@ Program:
 Priebeh schôdze:
 
 Ja: Mali by sme si určiť pre každý týždeň úlohy tak. aby každý bol zodpovedný za splnenie nejakej konkrétnej úlohy a každá úloha (issue) mala svoj deadline.
-- všetci súhlasia
+... všetci súhlasia
 Dávid: Samozrejme rozdelenie úloh ale vždy dopredu prediskutujeme.
-- všetci súhlasia
+... všetci súhlasia
 Dávid: Bolo túto nedeľu stretnutie k pyside? -- bol chorý
 Ja: Nebolo. Chceme ho mať túto sobotu o 15.00 .
-- všetci súhlasia
-- dostávam úlohu pripraviť a uploadnuť projekt na github do soboty 15.00.
+... všetci súhlasia
+... dostávam úlohu pripraviť a uploadnuť projekt na github do soboty 15.00.
 Ja: Lucka by mala napísať zadávateľovi ohľadom vyjasnenia vzťahu medzi krokom motora, uhlom motora, uhlom mriežky.
 Lucka: Áno, ale dajme dokopy ešte všetky otázky, čo máme.
-- pozeráme poznámky koordinátora k špecifikácii
+... pozeráme poznámky koordinátora k špecifikácii
 Dávid: Ako je to s tou citlivosťou lockinu?
 Sebastian: Je to v tom programe, ktorý nám k tomu dal. Pozriem to. Ale Lucka prosím ťa opýtaj sa ho pre isotu aj na to.
-- Lucka dostáva úlohu zajtra napísať mail s otázkami pre zadávateľa.
-- Ďalej pozeráme špecifikáciu.
-- Dávid a Sebastian sa dohodnú, že ju do nedele 17.00 upravia a zapracujú pripomienky tak, ako sme doteraz tomu rozumeli. Pokiaľ sa v odpovedi na Luckin mail ukáže, že sme to pochopilo nesprávne, prepíšu to podľa odpovedi na mail. Všetci súhlasia.
-- všetci majú rozdelené úlohy na tento týždeň. Ďalšie stretnutie je plánované na 22. 10. o 15.00.
+... Lucka dostáva úlohu zajtra napísať mail s otázkami pre zadávateľa.
+... Ďalej pozeráme špecifikáciu.
+... Dávid a Sebastian sa dohodnú, že ju do nedele 17.00 upravia a zapracujú pripomienky tak, ako sme doteraz tomu rozumeli. Pokiaľ sa v odpovedi na Luckin mail ukáže, že sme to pochopilo nesprávne, prepíšu to podľa odpovedi na mail. Všetci súhlasia.
+... všetci majú rozdelené úlohy na tento týždeň. Ďalšie stretnutie je plánované na 22. 10. o 15.00.
 
 Otázky pre zadávateľa:
 1. Aký je vzťah medzi krokom motora, nastavením uhla motora, nastavením uhla mriežky?
