@@ -7,38 +7,14 @@ Program:
 - rozdelenie úloh pre tento týždeň
 
 Priebeh schôdze:
+- určenie každotýždňových úloh, spolu so zodpovednou osobou a deadline (navrhovateľ - Martin. SCHVÁLENÉ VŠETKÝMI)
+- prediskutovať navrhované úlohy pred rozdelením medzi zodpovedné osoby (navrhovateľ - Dávid. SCHVÁLENÉ VŠETKÝMI)
+- stretnutie k Pyside v sobotu o 15:00 (navrhovateľ - Martin. SCHVÁLENÉ VŠETKÝMI) 
+- pripravenie stretnutia z predchádzajúceho bodu a nahranie projektu na Github do soboty 15:00 (zodpovedná osoba - Martin) 
+- napísanie mailu zadávateľovi ohľadom vyjasnenia vzťahu medzi krokovým motorom, uhlom motora a uhlom mriežky do stvrtka 22:00 (zodpovedná osoba - Lucka)
+- zapracovanie pripomienok v rámci revízie 2 od koordinátora, zohľadnenie odpovede na Luckin mail od zadávateľa, dohodnutie si rozdelenia kapitol, všetko do nedele 17:00 (zodpovedné osoby - Dávid, Sebastián)
+- ďalšie týždenné stretnutie naplánované na 22. 10. o 15.00.
 
-Ja: Mali by sme si určiť pre každý týždeň úlohy tak. aby každý bol zodpovedný za splnenie nejakej konkrétnej úlohy a každá úloha (issue) mala svoj deadline.
-
-... všetci súhlasia
-
-Dávid: Samozrejme rozdelenie úloh ale vždy dopredu prediskutujeme.
-
-... všetci súhlasia
-
-Ja: Chceme mať stretnutie k Pyside túto sobotu o 15.00 .
-
-... všetci súhlasia
-
-... dostávam úlohu pripraviť a uploadnuť projekt na github do soboty 15.00.
-
-Ja: Lucka by mala napísať zadávateľovi ohľadom vyjasnenia vzťahu medzi krokom motora, uhlom motora, uhlom mriežky.
-
-Lucka: Áno, ale dajme dokopy ešte všetky otázky, čo máme.
-
-... pozeráme poznámky koordinátora k špecifikácii
-
-Dávid: Ako je to s tou citlivosťou lockinu?
-
-Sebastian: Je to v tom programe, ktorý nám k tomu dal. Pozriem to. Ale Lucka prosím ťa opýtaj sa ho pre isotu aj na to.
-
-... Lucka dostáva úlohu zajtra napísať mail s otázkami pre zadávateľa.
-
-... Ďalej pozeráme špecifikáciu.
-
-... Dávid a Sebastian sa dohodnú, že ju do nedele 17.00 upravia a zapracujú pripomienky tak, ako sme doteraz tomu rozumeli. Pokiaľ sa v odpovedi na Luckin mail ukáže, že sme to pochopilo nesprávne, prepíšu to podľa odpovedi na mail. Všetci súhlasia.
-
-... všetci majú rozdelené úlohy na tento týždeň. Ďalšie stretnutie je plánované na 22. 10. o 15.00.
 
 Otázky pre zadávateľa:
 1. Aký je vzťah medzi krokom motora, nastavením uhla motora, nastavením uhla mriežky?
