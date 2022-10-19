@@ -16,9 +16,7 @@ Dávid: Samozrejme rozdelenie úloh ale vždy dopredu prediskutujeme.
 
 ... všetci súhlasia
 
-Dávid: Bolo túto nedeľu stretnutie k pyside? -- bol chorý
-
-Ja: Nebolo. Chceme ho mať túto sobotu o 15.00 .
+Ja: Chceme mať stretnutie k Pyside túto sobotu o 15.00 .
 
 ... všetci súhlasia
 
