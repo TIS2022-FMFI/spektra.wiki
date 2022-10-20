@@ -19,7 +19,7 @@ Dávid: Samozrejme rozdelenie úloh ale vždy dopredu prediskutujeme.
 
 ... všetci súhlasia
 
-Dávid: Bolo túto nedeľu stretnutie k pyside? -- bol neprítomný z objektívnych príčin
+Dávid: Bolo túto nedeľu stretnutie k pyside?
 
 Ja: Nebolo. Chceme ho mať túto sobotu o 15.00 .
 
